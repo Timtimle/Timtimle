@@ -9,31 +9,10 @@ I'm an undergraduate student at **Ho Chi Minh City University of Technology and 
 
 ## 🔬 Research Interests
 
-### Autonomous Systems & Embodied Intelligence
-
-- Visual perception and decision-making in autonomous environments.
-- World models for predicting environmental dynamics.
-- Learning through interaction, simulation, and experience.
-- Autonomous robotics and vision-based navigation.
-
-### Robustness & Generalization
-
-- Reliability under unfamiliar and changing conditions.
-- Out-of-distribution detection and uncertainty estimation.
-- Understanding and evaluating model failures.
-- Adaptation to new environments with limited data.
-
-### Multimodal Perception & Assistive Technologies
-
-- Combining visual, auditory, and other sensory information.
-- Sensory substitution and accessible human–computer interfaces.
-- Assistive systems supporting older adults and people with disabilities.
-
-### Music Perception & Computational Audio
-
-- Musical structure, emotion, and auditory perception.
-- Relationships between music, memory, and human experience.
-- Computational understanding of musical expression.
+- **Autonomous Systems & Embodied Intelligence:** World models, autonomous navigation, and decision-making.
+- **Robustness & Generalization:** Out-of-distribution reliability, uncertainty estimation, and adaptation.
+- **Multimodal Perception & Assistive Technologies:** Cross-modal perception, sensory substitution, and accessibility.
+- **Music Perception & Computational Audio:** Musical emotion, auditory perception, and memory.
 
 ---
 
