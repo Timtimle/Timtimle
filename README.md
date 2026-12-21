@@ -1,11 +1,9 @@
-# Hi there, I'm Nguyễn Gia Bảo 👋
+# Hi, I'm Nguyễn Gia Bảo
 
-I'm an undergraduate student at **Ho Chi Minh City University of Technology and Education (HCMUTE), Vietnam**.
+I'm an undergraduate student at **Ho Chi Minh City University of Technology and Education (HCMUTE), Vietnam**, with plans to pursue research-oriented graduate studies and publish peer-reviewed research.
 
-My recent work has involved vision-based steering estimation and experimental evaluation of image processing methods. I'm interested in taking this experience further into academic research, particularly in autonomous perception, intelligent decision-making, and systems that interact with the physical world.
-
-- 🔭 **Current Direction:** Autonomous Perception, World Models, Embodied Intelligence.
-- 🎓 **Academic Plans:** Research-oriented Master's studies and international research publications.
+- 🔭 **Research Direction:** Autonomous Systems, Embodied Intelligence, World Models.
+- 🎓 **Academic Plans:** Research-oriented Master's degree and international research publications.
 
 ---
 
@@ -41,11 +39,16 @@ My recent work has involved vision-based steering estimation and experimental ev
 
 ## 🛠️ Technical Background
 
-- **Programming Languages:** Python, JavaScript, SQL
-- **Frameworks & Libraries:** PyTorch, OpenCV, NumPy, Pandas
-- **Cloud Platforms:** AWS (Lambda, S3, EventBridge, SNS)
-- **Development Tools:** Git, GitHub, VS Code, Jupyter Notebook
-- **Research & Computing Platforms:** Kaggle, Google Colab
+- **Programming Languages:** C++, C#, Java, Python, JavaScript, SQL, Dart.
+- **AI & Scientific Computing:** PyTorch, Hugging Face Transformers, OpenCLIP, OpenCV, NumPy, Pandas.
+- **Backend Frameworks:** Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate ORM, FastAPI.
+- **Web Technologies:** Spring GraphQL, Thymeleaf, JSP/JSTL, REST APIs.
+- **Desktop & Mobile Development:** .NET Framework, WPF, Flutter, Firebase.
+- **Databases:** PostgreSQL, MySQL, Microsoft SQL Server, H2, Amazon DynamoDB.
+- **Cloud & Infrastructure:** AWS (EC2, S3, Lambda, RDS, API Gateway, EventBridge, SNS), Docker.
+- **Development Tools:** Git, GitHub, Maven, Visual Studio, VS Code, Jupyter Notebook.
+- **Research & Computing Platforms:** Kaggle, Google Colab.
+- **Competitive Programming:** Codeforces (C++) — competitive programming experience since high school.
 
 ---
 
