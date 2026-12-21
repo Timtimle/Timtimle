@@ -1,4 +1,4 @@
-# Hi, I'm Nguyễn Gia Bảo
+# Hi, I'm Nguyen Gia Bao
 
 I'm an undergraduate student at **Ho Chi Minh City University of Technology and Education (HCMUTE), Vietnam**, with plans to pursue research-oriented graduate studies, potentially leading to a Ph.D., and publish peer-reviewed research at international conferences.
 
