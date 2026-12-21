@@ -1,6 +1,6 @@
 # Hi, I'm Nguyễn Gia Bảo
 
-I'm an undergraduate student at **Ho Chi Minh City University of Technology and Education (HCMUTE), Vietnam**, with plans to pursue research-oriented graduate studies and publish peer-reviewed research.
+I'm an undergraduate student at **Ho Chi Minh City University of Technology and Education (HCMUTE), Vietnam**, with plans to pursue research-oriented graduate studies, potentially leading to a Ph.D., and publish peer-reviewed research at international conferences.
 
 - 🔭 **Research Direction:** Autonomous Systems, Embodied Intelligence, World Models.
 - 🎓 **Academic Plans:** Research-oriented Master's degree and international research publications.
